@@ -16,7 +16,7 @@ spec:
       - name: kubernetes-test-app
         image: kubernetes-test-app:latest # pull images from local minikube cluster
         imagePullPolicy: Never  # Tell Kubernetes not to pull from a registry
-        # image: vikash95/kubernetes-test-app:latest # pushing images from cloud repo to local minikube cluster
+        # image: vikash95/kubernetes-test-app:latest # pushing images from cloud repo to local minikube cluster , dockerhub
         resources:
           limits:
             memory: "64Mi"
