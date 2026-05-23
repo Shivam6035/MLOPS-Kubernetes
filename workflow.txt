@@ -9,4 +9,23 @@
 
 3. create deployment.yaml
 
-4. download and install minikube ( use to build cluster)
+4. download and install minikube ( use to build cluster) 
+
+    >> .exe download -> powershell command -> Run via powershell as admin -> restart terminal (reboot)
+
+      minikube start / minikube start--embed-certs (  run all powershell as admin)
+      minikube delete (to delete cluster)
+      minikube delete --all (to delete all)
+      minikube stop (to stop instances)
+      minikube start --driver=docker (setup minikube  with docker)
+      minikube status (to check status)
+      kubectl get all -A ( to see all pods)
+      kubectl get nodes -A ( to see nodes)
+      minikube start--nodes=2 (will make 2 nodes)
+      minikube image list (which  are the images present inside cluster)
+      docker images (see all present docker images) 
+      minikube image load kubernetes-test-app:latest (will add images to minikube cluster )
+      kubectl apply -f deployment.yaml (deployment  in any pods creation & service creation in VSCode)
+      kubect1 delete deployment kubernetes-test-app (delete deployment  images be still present)
+      kubectl delete pod <name>
+      minikube service kubernetes-test-app (will launch host)

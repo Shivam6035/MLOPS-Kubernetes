@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: kubernetes-test-app
 spec:
-  replicas: 2  # Number of pods
+  replicas: 2  # Number of pods even if we delete 1 pod and check for pods it will automatically create 1 pod to maintain the desired state of 2 pods
   selector:
     matchLabels:
       app: kubernetes-test-app
@@ -14,15 +14,18 @@ spec:
     spec:
       containers:
       - name: kubernetes-test-app
-        image: kubernetes-test-app:latest
+        image: kubernetes-test-app:latest # pull images from local minikube cluster
         imagePullPolicy: Never  # Tell Kubernetes not to pull from a registry
-        # image: vikash95/kubernetes-test-app:latest
+        # image: vikash95/kubernetes-test-app:latest # pushing images from cloud repo to local minikube cluster
         resources:
           limits:
             memory: "64Mi"
             cpu: "200m"
         ports:
         - containerPort: 5000
+
+# services yaml file to expose the deployment to the outside world  
+# provied      
 ---
 apiVersion: v1
 kind: Service
