@@ -1,0 +1,12 @@
+     kubernetes project 
+
+1.create a simple app in python & run in local host (use html & css to buld interface)
+
+2. build a new docker images  using command- "docker build -t kubernetes-test-app:latest ."
+        to check for existing docker - "docker images"
+        run newly build docker imaegs -"docker run -p 5000:5000 kubernetes-test-app:latest"
+
+
+3. create deployment.yaml
+
+4. download and install minikube ( use to build cluster)
