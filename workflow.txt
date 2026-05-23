@@ -25,7 +25,9 @@
       minikube image list (which  are the images present inside cluster)
       docker images (see all present docker images) 
       minikube image load kubernetes-test-app:latest (will add images to minikube cluster )
-      kubectl apply -f deployment.yaml (deployment  in any pods creation & service creation in VSCode)
+      kubectl apply -f deployment.yaml (deployment  in any pods creation & service creation in VSCode in present dir )
       kubect1 delete deployment kubernetes-test-app (delete deployment  images be still present)
       kubectl delete pod <name>
       minikube service kubernetes-test-app (will launch host)
+      minikube dashboard (will give us interactive dashboard)
+      kubectl get endpoints (shoes communication points)
